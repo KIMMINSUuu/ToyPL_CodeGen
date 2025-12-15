@@ -1,0 +1,24 @@
+program example;
+var
+    x, y, z : int;
+    result : real;
+    flag : bool;
+begin
+    read(x, y);
+    z := x + y * 2;
+
+    if z > 10 then
+        result := z / 2.0
+    else
+        result := z * 1.5;
+
+    flag := true;
+
+    while x < 100 do
+    begin
+        x := x + 1;
+        write(x)
+    end;
+
+    write(result, z, flag)
+end.

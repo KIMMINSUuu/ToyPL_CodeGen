@@ -1,0 +1,17 @@
+# Compiled files
+*.o
+toypl
+lex.yy.c
+toypl.tab.c
+toypl.tab.h
+
+# Generated code files
+*.code
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~

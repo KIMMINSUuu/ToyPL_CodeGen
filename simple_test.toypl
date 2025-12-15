@@ -1,0 +1,8 @@
+program simple;
+var
+    a, b, c : int;
+begin
+    read(a, b);
+    c := a + b;
+    write(c)
+end.
